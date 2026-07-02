@@ -1,1 +1,32 @@
 *.zip
+
+# 학습 가중치 및 대용량 산출물 (git 커밋 금지)
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.npy
+corpus_meta.jsonl
+weights_local/
+qwen32b_lora_adapters/
+lora_sbert_training_code_bundle/
+
+# AI Hub 공개 데이터 (별개 자료, 저장소 제외)
+02.지식재산권법_LLM_사전학습_및_Instruction_Tuning_데이터/
+
+# 정리 전 원본 (data/preprocessing, docs 등으로 재배치 완료됨)
+/fetch_apps_by_ipc.py
+/거절결정서파싱.md
+/텍스트마이닝3조최종발표.pptx
+/~$텍스트마이닝3조최종발표.pptx
+
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+.env
+
+# 시스템
+.DS_Store
+Thumbs.db
